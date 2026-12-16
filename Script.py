@@ -1,3 +1,4 @@
+
 class script(object):
 
     START_TXT = """<b>🌟 𝗪𝗲𝗹𝗰𝗼𝗺𝗲 {},</b>
@@ -172,20 +173,8 @@ class script(object):
     RESULT_TXT = """✅ <b>𝖧𝖾𝗒 {}!  𝖨 𝖿𝗈𝗎𝗇𝖽 𝗂𝗍 𝗂𝗇 𝗆𝗒 𝖽𝖺𝗍𝖺𝖻𝖺𝗌𝖾 🎯</b>"""
 
     CUSTOM_FILE_CAPTION = """<b>📁 𝖥𝗂𝗅𝖾 𝖭𝖺𝗆𝖾 : {file_name}
-📦 𝖥𝗂𝗅𝖾 𝖲𝗂𝗓𝖾 : {file_size}
+📦 𝖥𝗂𝗅𝖾 𝖲𝗂𝗓𝖾 : {file_size}</b>"""
 
-┌────────────────┐
-✨ <a href="https://t.me/+53lB8qzQaGFlNDll">𝖩𝗈𝗂𝗇 𝖤𝗅𝖽𝗈𝗋𝖺𝖽𝗈 :)</a>
-└────────────────┘
-
-╭───────────────╮
-⚡ <b>Instant Link Generator</b>
-├ 🔗 <a href="https://t.me/file2linkkuttu_bot">File ² Link</a>
-├ 🔗 <a href="https://t.me/filestreamk_bot">File Stream Bot</a>
-╰───────────────╯
-
-<u><i>📌 Download this file and play it using VLC or MX Player for the best experience and to avoid sound issues.</i></u></b>"""
-    
     RESTART_TXT = """✅ <b>𝗞𝘂𝘁𝘁𝘂 𝗕𝗼𝘁™  𝗥𝗲𝘀𝘁𝗮𝗿𝘁𝗲𝗱  🔄</b>
 
 ⚡ @im_goutham_josh"""
